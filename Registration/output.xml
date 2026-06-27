@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.5 on win32)" generated="2026-06-27T12:42:26.130037" rpa="false" schemaversion="5">
+<suite id="s1" name="Registration" source="C:\Users\FA1448TX\Desktop\robot\Registration\Registration.robot">
+<test id="s1-t1" name="User Registration Automation" line="14">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-27T12:42:26.307889" level="INFO">Opening browser 'chrome' to base url 'https://demoqa.com/text-box'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-27T12:42:26.307649" elapsed="12.980392"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-27T12:42:39.288558" elapsed="0.038391"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id:userName</arg>
+<arg>20s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-27T12:42:39.327362" elapsed="0.026361"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-27T12:42:39.354392" level="INFO">Typing text 'Pugal Beckham' into text field 'id:userName'.</msg>
+<arg>id:userName</arg>
+<arg>${FULLNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-27T12:42:39.354048" elapsed="0.106620"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-27T12:42:39.461520" level="INFO">Typing text 'pugal@gmail.com' into text field 'id:userEmail'.</msg>
+<arg>id:userEmail</arg>
+<arg>${EMAIL}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-27T12:42:39.461057" elapsed="0.109204"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-27T12:42:39.570906" level="INFO">Typing text 'Bangalore, Karnataka' into text field 'id:currentAddress'.</msg>
+<arg>id:currentAddress</arg>
+<arg>${CURRENT}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-27T12:42:39.570630" elapsed="0.081209"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-27T12:42:39.652578" level="INFO">Typing text 'Chennai, Tamil Nadu' into text field 'id:permanentAddress'.</msg>
+<arg>id:permanentAddress</arg>
+<arg>${PERMANENT}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-27T12:42:39.652214" elapsed="0.078425"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-06-27T12:42:39.731651" level="INFO">Clicking button 'id:submit'.</msg>
+<arg>id:submit</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-27T12:42:39.731192" elapsed="0.074645"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-06-27T12:42:39.819867" level="INFO">Current page contains text 'Pugal Beckham'.</msg>
+<arg>${FULLNAME}</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-06-27T12:42:39.806186" elapsed="0.014060"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-06-27T12:42:39.831552" level="INFO">Current page contains text 'pugal@gmail.com'.</msg>
+<arg>${EMAIL}</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-06-27T12:42:39.821160" elapsed="0.010635"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-06-27T12:42:39.845687" level="INFO">Current page contains text 'Bangalore, Karnataka'.</msg>
+<arg>${CURRENT}</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-06-27T12:42:39.832201" elapsed="0.013597"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-06-27T12:42:39.859396" level="INFO">Current page contains text 'Chennai, Tamil Nadu'.</msg>
+<arg>${PERMANENT}</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-06-27T12:42:39.846107" elapsed="0.013394"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-06-27T12:42:39.988655" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-2.png"&gt;&lt;img src="selenium-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-06-27T12:42:39.859773" elapsed="0.129037"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-06-27T12:42:39.989335" level="INFO">Opening url 'https://demoqa.com/text-box'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-06-27T12:42:39.989160" elapsed="0.460297"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id:userName</arg>
+<arg>20s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-27T12:42:40.449973" elapsed="0.021836"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>id:userName</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-27T12:42:40.472342" elapsed="0.062732"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>id:userEmail</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-27T12:42:40.535370" elapsed="0.027447"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>id:currentAddress</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-27T12:42:40.563355" elapsed="0.023584"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<arg>id:permanentAddress</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-27T12:42:40.587201" elapsed="0.021286"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-27T12:42:40.608753" elapsed="2.142673"/>
+</kw>
+<status status="PASS" start="2026-06-27T12:42:26.306881" elapsed="16.444807"/>
+</test>
+<status status="PASS" start="2026-06-27T12:42:26.132026" elapsed="16.620312"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Registration" id="s1" pass="1" fail="0" skip="0">Registration</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

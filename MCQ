@@ -1,0 +1,77 @@
+Robot Framework test cases are written inside which section?
+Test Cases
+
+Which library is commonly used for web automation in Robot Framework?
+SeleniumLibrary
+
+Which keyword opens a browser?
+Open Browser
+
+Which keyword closes all opened browsers?
+Close All Browsers
+
+Which keyword is used to type text into an input box?
+Input Text
+
+
+Which keyword clicks a button?
+Click Button
+
+Robot Framework files use which extension?
+ .robot
+
+Which keyword checks whether text exists on a webpage?
+Page Should Contain
+
+Which website is widely used for automation practice?
+SauceDemo
+
+Which keyword waits until an element becomes visible?
+Wait Until Element Is Visible
+
+Robot Framework is mainly used for
+Automation Testing   
+
+Which keyword captures a screenshot?                                      
+Capture Page Screenshot
+
+Which section stores variables?                                    
+Variables
+
+Which keyword verifies the page title?                                                
+Title Should Be     
+
+What command runs Robot Framework tests?                                       
+robot                                                  
+
+Which locator identifies an element by its ID?
+id
+
+XPath is mainly used to
+Locate web elements                                        
+
+
+Which keyword selects a value from a dropdown?
+Select From List By Label
+
+Which report is generated automatically after execution?
+report.html
+
+
+Which keyword verifies an element is visible?
+Element Should Be Visible
+
+Which keyword is used to maximize browser window?
+Maximize Browser Window
+
+Which keyword is used to sleep for 3 seconds?
+Sleep 3s
+
+Robot Framework supports
+Keyword-driven testing
+
+Which locator is generally more stable?                                     
+id
+
+Robot Framework execution generates      
+All of the above

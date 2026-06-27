@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.5 on win32)" generated="2026-06-27T13:08:48.963582" rpa="false" schemaversion="5">
+<suite id="s1" name="Product" source="C:\Users\FA1448TX\Desktop\robot\product\product.robot">
+<test id="s1-t1" name="Product Search Automation" line="10">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-27T13:08:49.144847" level="INFO">Opening browser 'chrome' to base url 'https://automationexercise.com'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-27T13:08:49.144577" elapsed="76.002659"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-27T13:10:05.147624" elapsed="0.048066"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Automation Exercise</arg>
+<arg>20s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-06-27T13:10:05.196155" elapsed="0.036344"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-27T13:10:05.233682" level="INFO">Clicking element 'xpath://a[@href='/products']'.</msg>
+<arg>xpath://a[@href='/products']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-27T13:10:05.233213" elapsed="21.673131"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id:search_product</arg>
+<arg>20s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-27T13:10:26.906772" elapsed="0.021546"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-27T13:10:26.928947" level="INFO">Typing text 'Blue Top' into text field 'id:search_product'.</msg>
+<arg>id:search_product</arg>
+<arg>${PRODUCT}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-27T13:10:26.928581" elapsed="0.095849"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-06-27T13:10:27.025493" level="INFO">Clicking button 'id:submit_search'.</msg>
+<arg>id:submit_search</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-27T13:10:27.025036" elapsed="5.086028"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${PRODUCT}</arg>
+<arg>20s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-06-27T13:10:32.111460" elapsed="0.011925"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-06-27T13:10:32.134466" level="INFO">Current page contains text 'Blue Top'.</msg>
+<arg>${PRODUCT}</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-06-27T13:10:32.123833" elapsed="0.010720"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>xpath:(//a[contains(text(),'View Product')])[1]</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-06-27T13:10:32.135120" elapsed="0.293927"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-27T13:10:32.429604" level="INFO">Clicking element 'xpath:(//a[contains(text(),'View Product')])[1]'.</msg>
+<msg time="2026-06-27T13:10:33.636204" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-8.png"&gt;&lt;img src="selenium-screenshot-8.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-06-27T13:10:33.636495" level="FAIL">ElementClickInterceptedException: Message: element click intercepted: Element &lt;a href="/product_details/1" style="color: brown;"&gt;...&lt;/a&gt; is not clickable at point (626, 700). Other element would receive the click: &lt;iframe id="aswift_4" name="aswift_4" style="min-height: auto; max-height: none; min-width: auto; max-width: none; width: 728px !important; height: 90px !important; display: block; margin: 0px auto;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="728" height="90" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" allow="attribution-reporting; run-ad-auction" src="https://googleads.g.doubleclick.net/pagead/html/r20260625/r20190131/zrt_lookup_fy2021.html#RS-1-&amp;amp;adk=1812271801&amp;amp;client=ca-pub-1677597403311019&amp;amp;fa=1&amp;amp;ifi=5&amp;amp;uci=a!5&amp;amp;btvi=3" data-google-container-id="a!5" tabindex="0" title="Advertisement" aria-label="Advertisement" data-google-query-id="CNqWqbb1ppUDFZ2-SwUdzWglPw" data-load-complete="true"&gt;&lt;/iframe&gt;
+  (Session info: chrome=149.0.7827.55); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff7028a3fa5+14925]
+	chromedriver!GetHandleVerifier [0x7ff7028a4000+14980]
+	chromedriver!(No symbol) [0x7ff7023e793d]
+	chromedriver!(No symbol) [0x7ff702449755]
+	chromedriver!(No symbol) [0x7ff70244736a]
+	chromedriver!(No symbol) [0x7ff7024446b7]
+	chromedriver!(No symbol) [0x7ff702443567]
+	chromedriver!(No symbol) [0x7ff702435f48]
+	chromedriver!(No symbol) [0x7ff70246a3ca]
+	chromedriver!(No symbol) [0x7ff7024357c6]
+	chromedriver!(No symbol) [0x7ff70248f39b]
+	chromedriver!(No symbol) [0x7ff70243401c]
+	chromedriver!(No symbol) [0x7ff702434f43]
+	chromedriver!GetHandleVerifier [0x7ff702e87591+5f7f11]
+	chromedriver!GetHandleVerifier [0x7ff702e81902+5f2282]
+	chromedriver!GetHandleVerifier [0x7ff702ea7115+617a95]
+	chromedriver!GetHandleVerifier [0x7ff7028c1dce+3274e]
+	chromedriver!GetHandleVerifier [0x7ff7028ca82c+3b1ac]
+	chromedriver!GetHandleVerifier [0x7ff7028ad744+1e0c4]
+	chromedriver!GetHandleVerifier [0x7ff7028ad8d4+1e254]
+	chromedriver!GetHandleVerifier [0x7ff702891447+1dc7]
+	KERNEL32!BaseThreadInitThunk [0x7ffdf70fe957+17]
+	ntdll!RtlUserThreadStart [0x7ffdf7a87c1c+2c]
+</msg>
+<arg>xpath:(//a[contains(text(),'View Product')])[1]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="FAIL" start="2026-06-27T13:10:32.429389" elapsed="1.210691">ElementClickInterceptedException: Message: element click intercepted: Element &lt;a href="/product_details/1" style="color: brown;"&gt;...&lt;/a&gt; is not clickable at point (626, 700). Other element would receive the click: &lt;iframe id="aswift_4" name="aswift_4" style="min-height: auto; max-height: none; min-width: auto; max-width: none; width: 728px !important; height: 90px !important; display: block; margin: 0px auto;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="728" height="90" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" allow="attribution-reporting; run-ad-auction" src="https://googleads.g.doubleclick.net/pagead/html/r20260625/r20190131/zrt_lookup_fy2021.html#RS-1-&amp;amp;adk=1812271801&amp;amp;client=ca-pub-1677597403311019&amp;amp;fa=1&amp;amp;ifi=5&amp;amp;uci=a!5&amp;amp;btvi=3" data-google-container-id="a!5" tabindex="0" title="Advertisement" aria-label="Advertisement" data-google-query-id="CNqWqbb1ppUDFZ2-SwUdzWglPw" data-load-complete="true"&gt;&lt;/iframe&gt;
+  (Session info: chrome=149.0.7827.55); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff7028a3fa5+14925]
+    [ Message content over the limit has been removed. ]
+	chromedriver!(No symbol) [0x7ff702449755]
+	chromedriver!(No symbol) [0x7ff70244736a]
+	chromedriver!(No symbol) [0x7ff7024446b7]
+	chromedriver!(No symbol) [0x7ff702443567]
+	chromedriver!(No symbol) [0x7ff702435f48]
+	chromedriver!(No symbol) [0x7ff70246a3ca]
+	chromedriver!(No symbol) [0x7ff7024357c6]
+	chromedriver!(No symbol) [0x7ff70248f39b]
+	chromedriver!(No symbol) [0x7ff70243401c]
+	chromedriver!(No symbol) [0x7ff702434f43]
+	chromedriver!GetHandleVerifier [0x7ff702e87591+5f7f11]
+	chromedriver!GetHandleVerifier [0x7ff702e81902+5f2282]
+	chromedriver!GetHandleVerifier [0x7ff702ea7115+617a95]
+	chromedriver!GetHandleVerifier [0x7ff7028c1dce+3274e]
+	chromedriver!GetHandleVerifier [0x7ff7028ca82c+3b1ac]
+	chromedriver!GetHandleVerifier [0x7ff7028ad744+1e0c4]
+	chromedriver!GetHandleVerifier [0x7ff7028ad8d4+1e254]
+	chromedriver!GetHandleVerifier [0x7ff702891447+1dc7]
+	KERNEL32!BaseThreadInitThunk [0x7ffdf70fe957+17]
+	ntdll!RtlUserThreadStart [0x7ffdf7a87c1c+2c]</status>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${PRODUCT}</arg>
+<arg>20s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="NOT RUN" start="2026-06-27T13:10:33.641264" elapsed="0.000055"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<arg>${PRODUCT}</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="NOT RUN" start="2026-06-27T13:10:33.641635" elapsed="0.000031"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<arg>Rs.</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="NOT RUN" start="2026-06-27T13:10:33.641810" elapsed="0.000021"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<arg>Availability</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="NOT RUN" start="2026-06-27T13:10:33.641977" elapsed="0.000024"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="NOT RUN" start="2026-06-27T13:10:33.642173" elapsed="0.000028"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="NOT RUN" start="2026-06-27T13:10:33.642347" elapsed="0.000030"/>
+</kw>
+<doc>Search for a product, verify details, and handle ad overlay issues</doc>
+<status status="FAIL" start="2026-06-27T13:08:49.143532" elapsed="104.499245">ElementClickInterceptedException: Message: element click intercepted: Element &lt;a href="/product_details/1" style="color: brown;"&gt;...&lt;/a&gt; is not clickable at point (626, 700). Other element would receive the click: &lt;iframe id="aswift_4" name="aswift_4" style="min-height: auto; max-height: none; min-width: auto; max-width: none; width: 728px !important; height: 90px !important; display: block; margin: 0px auto;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="728" height="90" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" allow="attribution-reporting; run-ad-auction" src="https://googleads.g.doubleclick.net/pagead/html/r20260625/r20190131/zrt_lookup_fy2021.html#RS-1-&amp;amp;adk=1812271801&amp;amp;client=ca-pub-1677597403311019&amp;amp;fa=1&amp;amp;ifi=5&amp;amp;uci=a!5&amp;amp;btvi=3" data-google-container-id="a!5" tabindex="0" title="Advertisement" aria-label="Advertisement" data-google-query-id="CNqWqbb1ppUDFZ2-SwUdzWglPw" data-load-complete="true"&gt;&lt;/iframe&gt;
+  (Session info: chrome=149.0.7827.55); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff7028a3fa5+14925]
+    [ Message content over the limit has been removed. ]
+	chromedriver!(No symbol) [0x7ff702449755]
+	chromedriver!(No symbol) [0x7ff70244736a]
+	chromedriver!(No symbol) [0x7ff7024446b7]
+	chromedriver!(No symbol) [0x7ff702443567]
+	chromedriver!(No symbol) [0x7ff702435f48]
+	chromedriver!(No symbol) [0x7ff70246a3ca]
+	chromedriver!(No symbol) [0x7ff7024357c6]
+	chromedriver!(No symbol) [0x7ff70248f39b]
+	chromedriver!(No symbol) [0x7ff70243401c]
+	chromedriver!(No symbol) [0x7ff702434f43]
+	chromedriver!GetHandleVerifier [0x7ff702e87591+5f7f11]
+	chromedriver!GetHandleVerifier [0x7ff702e81902+5f2282]
+	chromedriver!GetHandleVerifier [0x7ff702ea7115+617a95]
+	chromedriver!GetHandleVerifier [0x7ff7028c1dce+3274e]
+	chromedriver!GetHandleVerifier [0x7ff7028ca82c+3b1ac]
+	chromedriver!GetHandleVerifier [0x7ff7028ad744+1e0c4]
+	chromedriver!GetHandleVerifier [0x7ff7028ad8d4+1e254]
+	chromedriver!GetHandleVerifier [0x7ff702891447+1dc7]
+	KERNEL32!BaseThreadInitThunk [0x7ffdf70fe957+17]
+	ntdll!RtlUserThreadStart [0x7ffdf7a87c1c+2c]</status>
+</test>
+<status status="FAIL" start="2026-06-27T13:08:48.965652" elapsed="104.678139"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Product" id="s1" pass="0" fail="1" skip="0">Product</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
